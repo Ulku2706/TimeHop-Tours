@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking & Protocol | TimeHop Tours</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Inter:wght@400;500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a class="logo" href="index.html">⏳ TimeHop Tours</a>
+    <div class="nav-links"><a href="index.html">Home</a><a href="destinations.html">Destinations</a><a href="booking.html" class="active" aria-current="page">Booking &amp; Protocol</a></div>
+  </nav>
+
+  <header class="hero small">
+    <h1>Booking &amp; Protocol</h1>
+    <p>Read the time travel rules, then reserve your seat.</p>
+  </header>
+
+  <main class="booking">
+    <section class="panel">
+      <h2>Time Travel Protocol</h2>
+      <ol class="rules">
+        <li><strong>Do not change history.</strong> Observe, but never interfere with events.</li>
+        <li><strong>No modern devices.</strong> Phones and cameras stay in our lockers on past trips.</li>
+        <li><strong>Keep your identity secret.</strong> Never say that you come from another time.</li>
+        <li><strong>Take nothing, leave nothing.</strong> No souvenirs from the past or the future.</li>
+        <li><strong>Health check.</strong> A medical check is required 48 hours before departure.</li>
+        <li><strong>Be on time.</strong> Return to the meeting point when your guide calls.</li>
+      </ol>
+    </section>
+
+    <section class="panel">
+      <h2>Reservation Form</h2>
+      <form id="booking-form">
+        <label for="name">Full name</label>
+        <input type="text" id="name" required>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" required>
+
+        <label for="trip">Destination</label>
+        <select id="trip">
+          <option value="ataturk" data-price="60000" data-costume="10000" data-guide="2000">29 October 1923 – Proclamation of the Turkish Republic</option>
+          <option value="alexandria" data-price="35000" data-costume="8000" data-guide="5000">44 BC – The Library of Alexandria</option>
+          <option value="bronze-age" data-price="100000" data-costume="5000" data-guide="10000">1200 BC – Late Bronze Age Collapse & the “Sea Peoples”</option>
+          <option value="mu" data-price="150000" data-costume="2000" data-guide="15000">3000s – The Discovery of the Continent of Mu</option>
+          <option value="zero-g" data-price="90000" data-costume="20000" data-guide="1000">3500s – Zero Gravity Sports</option>
+          <option value="dream" data-price="200000" data-costume="20000" data-guide="10000">4065 – Fully Immersive Virtual Universes & Dream Architecture</option>
+        </select>
+
+        <label for="people">Number of travellers</label>
+        <input type="number" id="people" min="1" max="10" value="1" required>
+
+        <label class="check"><input type="checkbox" id="costume"> <span>Period costume (<span id="costume-price"></span> per person)</span></label>
+        <label class="check"><input type="checkbox" id="guide"> <span>Tour guide (<span id="guide-price"></span> per booking)</span></label>
+        <label class="check"><input type="checkbox" required> I accept the Time Travel Protocol</label>
+
+        <p class="total">Total: <strong id="total"></strong></p>
+        <button type="submit" class="btn">Complete booking</button>
+        <p id="message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 TimeHop Tours · A fictional travel agency created for a school project.</p>
+  </footer>
+  <script src="booking.js"></script>
+</body>
+</html>
